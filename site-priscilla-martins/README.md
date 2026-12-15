@@ -16,6 +16,7 @@ Proposta de site feita pela Kode Tech. É um arquivo `index.html` só (HTML, CSS
   - `img/pri-avatar.jpg`: recorte do rosto para a foto redonda do topo.
 - O disco de pele agora também é lilás.
 - A capa do vídeo Clareia Duo Íntimo é a capa real do Reel DVgJlxgDuDk (`img/clareia-capa.jpg`), sem a legenda queimada. O play do site fica por cima do play do Instagram.
+- No celular ficou só o botão redondo do WhatsApp flutuando (saiu a barra fixa com "Agendar avaliação").
 - O card Corporal usa `img/corporal-massagem.jpg`, recortada do post Dgup5oGtavw (massagem com óleos aquecidos), sem o texto do vídeo e levemente nitidizada.
 
 ## O que mudou na versão 2
@@ -45,7 +46,7 @@ Proposta de site feita pela Kode Tech. É um arquivo `index.html` só (HTML, CSS
     - aparece uma dica do horário do dia escolhido;
     - hoje, os períodos que já passaram ficam desativados;
     - a prévia da mensagem ganhou um rótulo;
-  - os botões fixos (WhatsApp e barra do celular) somem quando o formulário ou o rodapé está na tela;
+  - o botão fixo do WhatsApp some quando o formulário ou o rodapé está na tela;
   - o menu hambúrguer vale até 1100px, fecha com Esc e o ícone vira um X;
   - status "Aberto/Fechado" curto no celular e em telas médias.
 - **Acessibilidade**:
