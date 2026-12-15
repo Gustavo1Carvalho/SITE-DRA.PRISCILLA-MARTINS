@@ -1,0 +1,16 @@
+# O site fica na subpasta site-priscilla-martins/ (index.html + img/).
+# Sem isso o Netlify publica a raiz do repositório, que não tem index.html, e dá 404.
+[build]
+  publish = "site-priscilla-martins"
+  command = ""
+
+# Cache: as imagens e SVGs mudam pouco; o HTML sempre busca a versão nova.
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
